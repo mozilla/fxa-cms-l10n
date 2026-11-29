@@ -76,6 +76,8 @@ fxa-pageTitle-9ef4f0dd = Inteligentne okno | Konto Mozilli
 fxa-description-763ec700 = Możesz teraz korzystać z inteligentnego okna w Firefoksie.
 # Subject for New Device Login Email
 fxa-subject-b04c0a2c = Nowe logowanie do Twojego konta Mozilli
+# Headline for Passwordless Signin Otp Email
+fxa-headline-943c9f95 = Dokończ logowanie, aby korzystać z inteligentnego okna
 # Subject for Passwordless Signin Otp Email
 fxa-subject-ee265427 = Użyj tego kodu, aby dokończyć rejestrację
 # Headline for Passwordless Signup Otp Email
@@ -88,6 +90,8 @@ fxa-emailLogoAltText-763f7f1a = Firefox
 fxa-emailLogoWidth-ca27b150 = 120px
 # Page Title for Signin Cached Page
 fxa-pageTitle-2351bc23 = Inteligentne okno | Konta Mozilli
+# Description for Signin Passwordless Code Page
+fxa-description-ebf33c34 = Jeszcze tylko jeden krok do zalogowania.
 # Primary Button Text for Signin Passwordless Code Page
 fxa-primaryButtonText-a35fe0c1 = Otwórz inteligentne okno
 # Subject for Verify Login Code Email
@@ -225,6 +229,8 @@ fxa-description-0b19b103 = Użyj konta Mozilli, aby odblokować funkcje VPN, tak
 fxa-headline-785c79ef = Aktywuj wbudowany w Firefoksie VPN, aby zapewnić sobie dodatkową prywatność i ochronę
 # Description for New Device Login Email
 fxa-description-6c54afca = Twoja przeglądarka jest już prawie gotowa do zwiększenia poziomu prywatności.
+# Subject for Passwordless Signin Otp Email
+fxa-subject-8e6d45cf = Użyj tego kodu, aby dokończyć logowanie
 # Subject for Passwordless Signup Otp Email
 fxa-subject-de67b643 = Użyj tego kodu, aby dokończyć rejestrację
 # Email Logo Alt Text for Shared
