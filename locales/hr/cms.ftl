@@ -195,10 +195,24 @@ fxa-subject-10e5b452 = Potvrdi svoj račun za prijavu u Firefox
 
 ## l10n-16 - Send Tab - Account Menu
 
+# Description for Email First Page
+fxa-description-dde35cf5 = Prijavi se ili stvori račun za izravno dijeljenje stranica između uređaja.
+# Headline for Email First Page
+fxa-headline-911c1b69 = Unesi e-mail adresu za slanje stranice
 # Page Title for Email First Page
 fxa-pageTitle-001bb150 = Mozilla račun
 # Headline Font Size for Shared
 fxa-headlineFontSize-c21f969b = default
+# Description for Signin Cached Page
+fxa-description-12219a63 = Dijeli stranice izravno između uređaja gdje god si prijavljen/a.
+# Headline for Signin Cached Page
+fxa-headline-2242b561 = Nastavi slanje stranice
+# Headline for Signin Page
+fxa-headline-135116fc = Unesi lozinku za slanje stranice
+# Headline for Signup Set Password Page
+fxa-headline-370f47b3 = Stvori lozinku za slanje stranice
+# Description for Verify Short Code Email
+fxa-description-e8991369 = Potvrdi svoj račun i izravno dijeli stranice između uređaja gdje god si prijavljen/a.
 
 ## l10n-18 - Firefox Desktop - Relay Integration
 
@@ -238,15 +252,25 @@ fxa-subject-2322b41f = Potvrdi svoj račun za korištenje maski e-mail adrese
 # Description for Email First Page
 fxa-description-0b19b103 = Koristi svoj Mozilla račun za otključavanje VPN funkcija poput skrivanja lokacije.
 # Headline for Email First Page
-fxa-headline-785c79ef = Aktiviraj Firefoxov ugrađeni VPN za dodatnu privatnost i zaštitu
+fxa-headline-785c79ef = Aktiviraj Firefoxovu ugrađenu VPN mrežu za dodatnu privatnost i zaštitu
 # Description for New Device Login Email
 fxa-description-6c54afca = Gotovo si spreman/na poboljšati privatnost tvog preglednika.
+# Headline for Passwordless Signin Otp Email
+fxa-headline-08ad7263 = Završi registraciju za korištenje ugrađene VPN mreže u Firefoxu
+# Subject for Passwordless Signin Otp Email
+fxa-subject-8e6d45cf = Koristi ovaj kod za završavanje prijave
+# Headline for Passwordless Signup Otp Email
+fxa-headline-204eeb82 = Završi prijavu za korištenje ugrađene VPN mreže u Firefoxu
+# Subject for Passwordless Signup Otp Email
+fxa-subject-de67b643 = Koristi ovaj kod za završavanje registracije
 # Email Logo Alt Text for Shared
 fxa-emailLogoAltText-502f1bd9 = Mozilla
 # Header Logo Alt Text for Shared
 fxa-headerLogoAltText-502f1bd9 = Mozilla
 # Description for Signin Cached Page
 fxa-description-1745f244 = Nastavi sa svojim Mozilla računom za otključavanje VPN funkcija poput skrivanja lokacije.
+# Headline for Signin Passwordless Code Page
+fxa-headline-21296b0d = Aktiviraj ugrađenu VPN mrežu s Mozilla računom
 # Page Title for Signup Confirm Code Page
 fxa-pageTitle-a8211ca7 = Mozilla – Registriraj se za račun
 # Description for Verify Login Code Email
@@ -274,6 +298,28 @@ fxa-description-ef1fb997 = Potvrdi svoj račun
 fxa-headline-f8578b7c = Koristi priloženi kod za potvrđivanje tvog Mozilla računa.
 # Subject for Verify Short Code Email
 fxa-subject-f3d09e03 = Potvrdi svoj račun za korištenje preglednika Firefox
+
+## l10n-20 - VPN (Panel)
+
+# Description for Email First Page
+fxa-description-61213e9e = Prijavi se ili stvori račun za otključavanje VPN funkcija poput skrivanja tvoje lokacije.
+# Headline for Verify Short Code Email
+fxa-headline-9627bd4a = Potvrdi svoj račun za korištenje ugrađene VPN mreže Firefoxa
+# Subject for Verify Short Code Email
+fxa-subject-9627bd4a = Potvrdi svoj račun za korištenje ugrađene VPN mreže Firefoxa
+
+## l10n-22 - Firefox Desktop - Password Manager
+
+# Description for Email First Page
+fxa-description-78fd76ac = Koristi svoj Mozilla račun za sigurnu sinkronizaciju s drugim uređajem.
+# Headline for Email First Page
+fxa-headline-0ec7d798 = Nabavi spremljene lozinke svugdje
+# Logo Alt Text for Shared
+fxa-logoAltText-763f7f1a = Firefox
+# Description for Signup Set Password Page
+fxa-description-32c1f240 = Stvori Mozilla račun za sigurnu sinkronizaciju s drugim uređajem.
+# Subject for Verify Short Code Email
+fxa-subject-9235d479 = Potvrdi svoj račun za sinkronizaciju
 
 ## l10n-3 - Monitor-landingpage-experiment-v1
 
