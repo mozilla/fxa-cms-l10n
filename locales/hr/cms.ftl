@@ -74,12 +74,40 @@ fxa-headline-d54122be = Prijavi se za korištenje pametnog prozora
 fxa-pageTitle-9ef4f0dd = Pametni prozor | Mozilla račun
 # Description for New Device Login Email
 fxa-description-763ec700 = Sada možete koristiti pametni prozor u Firefoxu.
+# Subject for New Device Login Email
+fxa-subject-b04c0a2c = Nova prijava na tvom Mozilla računu
+# Description for Passwordless Signin Otp Email
+fxa-description-8c69b083 = Ova e-mail adresa je korištena za prijavu od:
+# Headline for Passwordless Signin Otp Email
+fxa-headline-943c9f95 = Završi prijavu za korištenje pametnog prozora
+# Subject for Passwordless Signin Otp Email
+fxa-subject-ee265427 = Koristi ovaj kod za završavanje registracije
+# Description for Passwordless Signup Otp Email
+fxa-description-ea6cd8f8 = Račun je stvoren pomoću ove e-mail adrese od:
+# Headline for Passwordless Signup Otp Email
+fxa-headline-574e7a6e = Završi registraciju za korištenje pametnog prozora u Firefoxu
 # Email From Name for Shared
 fxa-emailFromName-763f7f1a = Firefox
 # Email Logo Alt Text for Shared
 fxa-emailLogoAltText-763f7f1a = Firefox
 # Email Logo Width for Shared
 fxa-emailLogoWidth-ca27b150 = 120px
+# Description for Signin Cached Page
+fxa-description-d9154126 = Nastavi sa svojim Mozilla računom za korištenje pametnog prozora.
+# Headline for Signin Cached Page
+fxa-headline-52e7ed4b = Spreman/na za pametni prozor?
+# Page Title for Signin Cached Page
+fxa-pageTitle-2351bc23 = Pametni prozor | Mozilla računi
+# Description for Signin Passwordless Code Page
+fxa-description-ebf33c34 = Još jedan korak za prijavu.
+# Primary Button Text for Signin Passwordless Code Page
+fxa-primaryButtonText-a35fe0c1 = Otvori pametni prozor
+# Description for Signup Passwordless Code Page
+fxa-description-02723363 = Još jedan korak za stvaranje računa i prijavu.
+# Subject for Verify Login Code Email
+fxa-subject-058e122d = Tvoj potvrdni kod
+# Headline for Verify Short Code Email
+fxa-headline-72079cba = Potvrdi svoj račun za korištenje pametnog prozora u Firefoxu
 
 ## l10n-12 - Firefox Desktop Sync - Spotlight Create Backup
 
@@ -114,12 +142,18 @@ fxa-subject-c9fd4b52 = Potvrdi svoj Mozilla račun za sinkronizaciju
 
 # Description for Email First Page
 fxa-description-4ac18cac = Sinkroniziraj svoje lozinke, kartice i zabilješke gdjegod koristiš Firefox.
+# Headline for Email First Page
+fxa-headline-b36f2b05 = Unesi e-mail adresu za pokretanje sinkronizacije
 # Primary Button Text for Email First Page
 fxa-primaryButtonText-a20eb81e = Registriraj se ili se prijavi
 # Email From Name for Shared
 fxa-emailFromName-502f1bd9 = Mozilla
+# Headline for Signin Page
+fxa-headline-c2b34227 = Unesi lozinku za pokretanje sinkronizacije
 # Description for Signup Set Password Page
 fxa-description-201c6fe1 = Sinkroniziraj svoje lozinke, načine plaćanja, zabilješke i još više gdje god koristiš Firefox.
+# Headline for Signup Set Password Page
+fxa-headline-7a6bf86a = Stvori lozinku za pokretanje sinkronizacije
 # Headline for Verify Short Code Email
 fxa-headline-929376b4 = Dovrši postavljanje sinkronizacije
 
