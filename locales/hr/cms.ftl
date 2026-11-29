@@ -66,6 +66,14 @@ fxa-subject-ef1fb997 = Potvrdi svoj račun
 
 ## l10n-11 - Firefox Desktop - Smart Window
 
+# Description for Email First Page
+fxa-description-e7d92b5e = Prijavi se na svoj Mozilla račun ili stvori račun.
+# Headline for Email First Page
+fxa-headline-d54122be = Prijavi se za korištenje pametnog prozora
+# Page Title for Email First Page
+fxa-pageTitle-9ef4f0dd = Pametni prozor | Mozilla račun
+# Description for New Device Login Email
+fxa-description-763ec700 = Sada možete koristiti pametni prozor u Firefoxu.
 # Email From Name for Shared
 fxa-emailFromName-763f7f1a = Firefox
 # Email Logo Alt Text for Shared
