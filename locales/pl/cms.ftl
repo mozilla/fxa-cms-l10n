@@ -232,9 +232,11 @@ fxa-headline-785c79ef = Aktywuj wbudowany w Firefoksie VPN, aby zapewnić sobie
 # Description for New Device Login Email
 fxa-description-6c54afca = Twoja przeglądarka jest już prawie gotowa do zwiększenia poziomu prywatności.
 # Headline for Passwordless Signin Otp Email
-fxa-headline-08ad7263 = Dokończ rejestrację, aby korzystać z wbudowanego VPN-a w Firefoksie
+fxa-headline-08ad7263 = Zakończ logowanie, aby korzystać z wbudowanego VPN-a w Firefoksie
 # Subject for Passwordless Signin Otp Email
 fxa-subject-8e6d45cf = Użyj tego kodu, aby dokończyć logowanie
+# Headline for Passwordless Signup Otp Email
+fxa-headline-204eeb82 = Dokończ rejestrację, aby korzystać z wbudowanego VPN-a w Firefoksie
 # Subject for Passwordless Signup Otp Email
 fxa-subject-de67b643 = Użyj tego kodu, aby dokończyć rejestrację
 # Email Logo Alt Text for Shared
