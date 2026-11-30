@@ -187,6 +187,8 @@ fxa-subject-10e5b452 = Potwierdź swoje konto, aby zalogować się do przegląda
 fxa-pageTitle-001bb150 = Konto Mozilli
 # Headline Font Size for Shared
 fxa-headlineFontSize-c21f969b = default
+# Description for Verify Short Code Email
+fxa-description-e8991369 = Potwierdź konto, aby błyskawicznie przesyłać strony między wszystkimi urządzeniami, na których się zalogujesz.
 
 ## l10n-18 - Firefox Desktop - Relay Integration
 
@@ -229,6 +231,8 @@ fxa-description-0b19b103 = Użyj konta Mozilli, aby odblokować funkcje VPN, tak
 fxa-headline-785c79ef = Aktywuj wbudowany w Firefoksie VPN, aby zapewnić sobie dodatkową prywatność i ochronę
 # Description for New Device Login Email
 fxa-description-6c54afca = Twoja przeglądarka jest już prawie gotowa do zwiększenia poziomu prywatności.
+# Headline for Passwordless Signin Otp Email
+fxa-headline-08ad7263 = Dokończ rejestrację, aby korzystać z wbudowanego VPN-a w Firefoksie
 # Subject for Passwordless Signin Otp Email
 fxa-subject-8e6d45cf = Użyj tego kodu, aby dokończyć logowanie
 # Subject for Passwordless Signup Otp Email
