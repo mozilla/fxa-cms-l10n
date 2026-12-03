@@ -48,7 +48,7 @@ fxa-headline-3ed2d228 = Synkronisering er slått på
 # Primary Button Text for Signup Confirmed Sync Page
 fxa-primaryButtonText-598649e6 = Legg til ei anna eining
 # Headline for Signup Set Password Page
-fxa-headline-72786b8a = Opprett eit passord
+fxa-headline-72786b8a = Lag eit passord
 # Primary Button Text for Signup Set Password Page
 fxa-primaryButtonText-42369faa = Opprett konto
 # Description for Verify Login Code Email
@@ -130,7 +130,7 @@ fxa-description-5649263e = Logg inn for å sikkerheitskopiere denne eininga.
 # Description for Signup Set Password Page
 fxa-description-3db4ef62 = Sikkerheitskopier Firefox-dataa dine trygt med et passord.
 # Headline for Signup Set Password Page
-fxa-headline-0dffe504 = Opprett eit passord for å verne dataa dine
+fxa-headline-0dffe504 = Lag eit passord for å verne dataa dine
 # Description for Verify Short Code Email
 fxa-description-bb7998da = Stadfest kontoen din og synkroniser passorda dine overalt der du er innlogga på Firefox, og start med:
 # Headline for Verify Short Code Email
@@ -153,7 +153,7 @@ fxa-headline-c2b34227 = Skriv inn passord for å starte synkronisering
 # Description for Signup Set Password Page
 fxa-description-201c6fe1 = Synkroniser passorda, betalingsmåtar, bokmerka, og meir, overalt der du brukar Firefox.
 # Headline for Signup Set Password Page
-fxa-headline-7a6bf86a = Opprett eit passord for å begynne å synkronisere
+fxa-headline-7a6bf86a = Lag eit passord for å begynne å synkronisere
 # Headline for Verify Short Code Email
 fxa-headline-929376b4 = Fullfør synkroniseringsoppsettet
 
@@ -164,7 +164,7 @@ fxa-headline-33e9f42d = Hald fram til Mozilla-kontoen din
 # Description for Signup Set Password Page
 fxa-description-c05d9d00 = Vernar passorda dine, bokmerka dine og synkroniserte Firefox-data med kryptering overalt du er innlogga.
 # Headline for Signup Set Password Page
-fxa-headline-48cc8c34 = Opprett eit passord for sikker synkronisering
+fxa-headline-48cc8c34 = Lag eit passord for sikker synkronisering
 
 ## l10n-15 - Firefox Desktop Sync - VPN Promo
 
@@ -210,7 +210,7 @@ fxa-headline-2242b561 = Hald fram med å sende ei side
 # Headline for Signin Page
 fxa-headline-135116fc = Skriv inn passord for å sende ei side
 # Headline for Signup Set Password Page
-fxa-headline-370f47b3 = Opprett eit passord for å sende ei side
+fxa-headline-370f47b3 = Lag eit passord for å sende ei side
 # Description for Verify Short Code Email
 fxa-description-e8991369 = Stadfest kontoen din og del sider direkte mellom einingar overalt der du er logga inn.
 
@@ -237,7 +237,7 @@ fxa-pageTitle-d38aa094 = Registrer deg for å beskytte innboksen din mot søppel
 # Description for Signup Set Password Page
 fxa-description-e45e7923 = Dette opprettar Mozilla-kontoen din, slik at du kan bruke og handtere e-postalias.
 # Page Title for Signup Set Password Page
-fxa-pageTitle-64718864 = Opprett eit passord for å beskytte innboksen din mot søppelpost (spam)
+fxa-pageTitle-64718864 = Lag eit passord for å verne innboksen din mot søppelpost (spam)
 # Description for Verify Login Code Email
 fxa-description-1048eab0 = Hald kontoen din trygg ved å godkjenne innlogginga med godkjenningskoden nedanfor.
 # Description for Verify Short Code Email
@@ -346,7 +346,7 @@ fxa-description-ab270ce7 = Logg inn på Mozilla-kontoen din for å bruke Mozilla
 # Headline for Signup Confirmed Sync Page
 fxa-headline-74db8403 = Synkronisering stadfesta
 # Headline for Signup Set Password Page
-fxa-headline-47e5e3c7 = Opprett eit passord for å starte ei skanning
+fxa-headline-47e5e3c7 = Lag eit passord for å starte ei skanning
 # Headline for Verify Login Code Email
 fxa-headline-461a0bbf = Stadfest kontoen din for å bruke Mozilla Monitor
 # Subject for Verify Login Code Email
