@@ -217,10 +217,18 @@ fxa-description-0b19b103 = Përdorni llogarinë tuaj Mozilla që të shkyçni ve
 fxa-description-6c54afca = Jeni thuajse gati të përforconi privatësinë e shfletuesit tuaj.
 # Subject for Passwordless Signin Otp Email
 fxa-subject-8e6d45cf = Përdorni këtë kod që të përfundoni hyrjen
+# Headline for Passwordless Signup Otp Email
+fxa-headline-204eeb82 = Finish your sign up to use Që të përdorni VPN-në e brendshme në Firefox, përfundoni regjistrimin tuaj
+# Subject for Passwordless Signup Otp Email
+fxa-subject-de67b643 = Përdorni këtë kod që të përfundoni regjistrimin
 # Email Logo Alt Text for Shared
 fxa-emailLogoAltText-502f1bd9 = Mozilla
 # Header Logo Alt Text for Shared
 fxa-headerLogoAltText-502f1bd9 = Mozilla
+# Description for Signin Cached Page
+fxa-description-1745f244 = Që të shkyçni veçori VPN, bie fjala, fshehje të vendndodhjes tuaj, vazhdoni me llogarinë tuaj Mozilla.
+# Headline for Signin Passwordless Code Page
+fxa-headline-21296b0d = Aktivizoni VPN-në tuaj të brendshme me një llogari Mozilla
 # Page Title for Signup Confirm Code Page
 fxa-pageTitle-a8211ca7 = Mozilla - Regjistrohuni për një llogari
 # Description for Verify Login Code Email
@@ -248,6 +256,28 @@ fxa-description-ef1fb997 = Ripohoni llogarinë tuaj
 fxa-headline-f8578b7c = Përdorni kodin e përfshirë, që të ripohoni  llogarinë tuaj Mozilla.
 # Subject for Verify Short Code Email
 fxa-subject-f3d09e03 = Që të përdorni Shfletuesin Firefox, ripohoni llogarinë tuaj
+
+## l10n-20 - VPN (Panel)
+
+# Description for Email First Page
+fxa-description-61213e9e = Bëni hyrjen, ose krijoni një llogari, që të shkyçni veçori VPN, bie fjala, fshehje të vendndodhjes tuaj.
+# Headline for Verify Short Code Email
+fxa-headline-9627bd4a = Që të përdorni VPN-në e brendshme të Firefox-it, ripohoni llogarinë tuaj
+# Subject for Verify Short Code Email
+fxa-subject-9627bd4a = Që të përdorni VPN-në e brendshme të Firefox-it, ripohoni llogarinë tuaj
+
+## l10n-22 - Firefox Desktop - Password Manager
+
+# Description for Email First Page
+fxa-description-78fd76ac = Përdoreni llogarinë tuaj Mozilla për të njëkohësuar në mënyrë të siguruar gjërat në një pajisje tjetër.
+# Headline for Email First Page
+fxa-headline-0ec7d798 = Merrini kudo fjalëkalimet e ruajtur
+# Logo Alt Text for Shared
+fxa-logoAltText-763f7f1a = Firefox
+# Description for Signup Set Password Page
+fxa-description-32c1f240 = Për të njëkohësuar në mënyrë të siguruar gjërat në një pajisje tjetër, krijoni një llogari Mozilla.
+# Subject for Verify Short Code Email
+fxa-subject-9235d479 = Që të bëhet njëkohësimi, ripohoni llogarinë tuaj
 
 ## l10n-3 - Monitor-landingpage-experiment-v1
 
