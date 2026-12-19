@@ -21,6 +21,10 @@ fxa-headlineFontSize-075a3e36 = medium
 fxa-logoAltText-96e4284e = Stemë Firefox-i
 # Page Title for Shared
 fxa-pageTitle-ffd8275e = Ujdisni njëkohësim Firefox-i
+# Description for Signin Cached Page
+fxa-description-406f5ceb = Mbani të njëkohësuar fjalëkalimet, faqerojtësit, etj.
+# Headline for Signin Cached Page
+fxa-headline-3e321300 = Vazhdo te njëkohësimi
 # Description for Signin Page
 fxa-description-aedac88d = Njëkohësoni fjalëkalime, etj, kurdo që bëni hyrjen në llogari.
 # Headline for Signin Page
@@ -62,12 +66,20 @@ fxa-subject-ef1fb997 = Ripohoni llogarinë tuaj
 
 ## l10n-11 - Firefox Desktop - Smart Window
 
+# Description for Email First Page
+fxa-description-e7d92b5e = Bëni hyrjen te llogaria juaj Mozilla, ose krijoni një të tillë.
 # Email From Name for Shared
 fxa-emailFromName-763f7f1a = Firefox
 # Email Logo Alt Text for Shared
 fxa-emailLogoAltText-763f7f1a = Firefox
 # Email Logo Width for Shared
 fxa-emailLogoWidth-ca27b150 = 120px
+# Description for Signup Passwordless Code Page
+fxa-description-02723363 = Edhe një hap për të krijuar llogarinë tuaj dhe bërë hyrjen në të.
+# Subject for Verify Login Code Email
+fxa-subject-058e122d = Kodi juaj i ripohimit
+# Headline for Verify Short Code Email
+fxa-headline-72079cba = Që të përdorni Dritare të Mençur në Firefox, ripohoni llogarinë tuaj
 
 ## l10n-12 - Firefox Desktop Sync - Spotlight Create Backup
 
@@ -102,12 +114,18 @@ fxa-subject-c9fd4b52 = Që të bëhet njëkohësim, ripohoni llogarinë tuaj Moz
 
 # Description for Email First Page
 fxa-description-4ac18cac = Njëkohësoni fjalëkalimet, skedat dhe faqerojtësit tuaj, kudo që përdorni Firefox-in.
+# Headline for Email First Page
+fxa-headline-b36f2b05 = Që të fillojë njëkohësimi, jepni email
 # Primary Button Text for Email First Page
 fxa-primaryButtonText-a20eb81e = Hyni ose regjistrohuni
 # Email From Name for Shared
 fxa-emailFromName-502f1bd9 = Mozilla
+# Headline for Signin Page
+fxa-headline-c2b34227 = Që të fillojë njëkohësimi, jepni fjalëkalim
 # Description for Signup Set Password Page
 fxa-description-201c6fe1 = Njëkohësoni fjalëkalimet tuaja, metoda pagesash, faqerojtës, etj, kudo që përdorni Firefox-in.
+# Headline for Signup Set Password Page
+fxa-headline-7a6bf86a = Që të fillojë njëkohësimi, krijoni një fjalëkalim
 # Headline for Verify Short Code Email
 fxa-headline-929376b4 = Përfundoni ujdisjen e njëkohësimeve
 
@@ -149,6 +167,10 @@ fxa-subject-10e5b452 = Që të bëni hyrjen te Firefox-i, ripohoni llogarinë tu
 
 ## l10n-16 - Send Tab - Account Menu
 
+# Description for Email First Page
+fxa-description-dde35cf5 = Që të ndani menjëherë faqe mes pajisjesh, bëni hyrjen në llogari, ose krijoni një të tillë.
+# Headline for Email First Page
+fxa-headline-911c1b69 = Që të dërgohet një faqe, jepni email
 # Page Title for Email First Page
 fxa-pageTitle-001bb150 = Llogari Mozilla
 # Headline Font Size for Shared
@@ -170,6 +192,8 @@ fxa-headline-db70c503 = Llogaria juaj u përdor për të bërë hyrjen
 fxa-additionalAccessibilityInfo-5deba5d1 = Firefox-i do të provojë t’ju dërgojë te përdorimi i një maske email pasi të keni bërë hyrjen në llogari.
 # Header Logo Alt Text for Shared
 fxa-headerLogoAltText-763f7f1a = Firefox
+# Headline for Signin Cached Page
+fxa-headline-7631d75e = Që të mbroni email-in tuaj nga mesazhe të padëshiruar, bëni hyrjen në llogari.
 # Page Title for Signup Confirm Code Page
 fxa-pageTitle-d38aa094 = Që të mbroni email-in tuaj nga mesazhe të padëshiruar, regjistrohuni.
 # Description for Signup Set Password Page
@@ -187,8 +211,12 @@ fxa-subject-2322b41f = Që të përdorni maska email, ripohoni llogarinë tuaj
 
 ## l10n-19 - VPN (Settings)
 
+# Description for Email First Page
+fxa-description-0b19b103 = Përdorni llogarinë tuaj Mozilla që të shkyçni veçori VPN, bie fjala, fshehje të vendndodhjes tuaj.
 # Description for New Device Login Email
 fxa-description-6c54afca = Jeni thuajse gati të përforconi privatësinë e shfletuesit tuaj.
+# Subject for Passwordless Signin Otp Email
+fxa-subject-8e6d45cf = Përdorni këtë kod që të përfundoni hyrjen
 # Email Logo Alt Text for Shared
 fxa-emailLogoAltText-502f1bd9 = Mozilla
 # Header Logo Alt Text for Shared
