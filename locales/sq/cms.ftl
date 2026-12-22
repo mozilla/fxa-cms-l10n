@@ -68,6 +68,10 @@ fxa-subject-ef1fb997 = Ripohoni llogarinë tuaj
 
 # Description for Email First Page
 fxa-description-e7d92b5e = Bëni hyrjen te llogaria juaj Mozilla, ose krijoni një të tillë.
+# Subject for Passwordless Signin Otp Email
+fxa-subject-ee265427 = Përdorni këtë kod që të përfundoni regjistrimin
+# Description for Passwordless Signup Otp Email
+fxa-description-ea6cd8f8 = Është krijuar një llogari duke përdorur këtë adresë email nga:
 # Email From Name for Shared
 fxa-emailFromName-763f7f1a = Firefox
 # Email Logo Alt Text for Shared
@@ -175,6 +179,14 @@ fxa-headline-911c1b69 = Që të dërgohet një faqe, jepni email
 fxa-pageTitle-001bb150 = Llogari Mozilla
 # Headline Font Size for Shared
 fxa-headlineFontSize-c21f969b = default
+# Headline for Signin Cached Page
+fxa-headline-2242b561 = Që të dërgoni një faqe, vazhdoni
+# Headline for Signin Page
+fxa-headline-135116fc = Që të dërgohet një faqe, jepni fjalëkalim
+# Headline for Signup Set Password Page
+fxa-headline-370f47b3 = Që të dërgohet një faqe, krijoni një fjalëkalim
+# Description for Verify Short Code Email
+fxa-description-e8991369 = Ripohoni llogarinë tuaj dhe ndani menjëherë faqe mes pajisjesh, kudo ku keni bërë  hyrjen.
 
 ## l10n-18 - Firefox Desktop - Relay Integration
 
@@ -213,8 +225,12 @@ fxa-subject-2322b41f = Që të përdorni maska email, ripohoni llogarinë tuaj
 
 # Description for Email First Page
 fxa-description-0b19b103 = Përdorni llogarinë tuaj Mozilla që të shkyçni veçori VPN, bie fjala, fshehje të vendndodhjes tuaj.
+# Headline for Email First Page
+fxa-headline-785c79ef = Aktivizoni VPN të brendshme të Firefox-it, për më tepër privatësi dhe mbrotje
 # Description for New Device Login Email
 fxa-description-6c54afca = Jeni thuajse gati të përforconi privatësinë e shfletuesit tuaj.
+# Headline for Passwordless Signin Otp Email
+fxa-headline-08ad7263 = Që të përdorni VPN të brendshme të Firefox-it, përfundoni hyrjen në llogari
 # Subject for Passwordless Signin Otp Email
 fxa-subject-8e6d45cf = Përdorni këtë kod që të përfundoni hyrjen
 # Headline for Passwordless Signup Otp Email
