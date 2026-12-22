@@ -162,6 +162,10 @@ fxa-headlineFontSize-c21f969b = default
 
 # Logo Alt Text for Email First Page
 fxa-logoAltText-8d308a03 = ниқоби почтаи электронӣ
+# Page Title for Email First Page
+fxa-pageTitle-8e453cea = Паёмдони худро аз паёмҳои номатлуб муҳофизат кунед | Ҳисобҳои «Mozilla»
+# Headline for New Device Login Email
+fxa-headline-db70c503 = Ҳисоби шумо барои воридшавӣ истифода шуд
 # Header Logo Alt Text for Shared
 fxa-headerLogoAltText-763f7f1a = Firefox
 
