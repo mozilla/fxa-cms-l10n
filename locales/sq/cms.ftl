@@ -94,6 +94,14 @@ fxa-emailLogoAltText-763f7f1a = Firefox
 fxa-emailLogoWidth-ca27b150 = 120px
 # Description for Signin Cached Page
 fxa-description-d9154126 = Që të përdorni Dritare të Mençur, vazhdoni me llogarinë tuaj Mozilla.
+# Headline for Signin Cached Page
+fxa-headline-52e7ed4b = Gati për Dritare të Mençur?
+# Page Title for Signin Cached Page
+fxa-pageTitle-2351bc23 = Dritare e Mençur | Llogari Mozilla
+# Description for Signin Passwordless Code Page
+fxa-description-ebf33c34 = Edhe një hap për të bërë hyrjen.
+# Primary Button Text for Signin Passwordless Code Page
+fxa-primaryButtonText-a35fe0c1 = Hap Dritare të Mençur
 # Description for Signup Passwordless Code Page
 fxa-description-02723363 = Edhe një hap për të krijuar llogarinë tuaj dhe bërë hyrjen në të.
 # Subject for Verify Login Code Email
@@ -195,6 +203,8 @@ fxa-headline-911c1b69 = Që të dërgohet një faqe, jepni email
 fxa-pageTitle-001bb150 = Llogari Mozilla
 # Headline Font Size for Shared
 fxa-headlineFontSize-c21f969b = default
+# Description for Signin Cached Page
+fxa-description-12219a63 = Ndani në vend faqe mes pajisjesh kudo ku keni bërë hyrjen.
 # Headline for Signin Cached Page
 fxa-headline-2242b561 = Që të dërgoni një faqe, vazhdoni
 # Headline for Signin Page
