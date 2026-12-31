@@ -68,16 +68,32 @@ fxa-subject-ef1fb997 = Ripohoni llogarinë tuaj
 
 # Description for Email First Page
 fxa-description-e7d92b5e = Bëni hyrjen te llogaria juaj Mozilla, ose krijoni një të tillë.
+# Headline for Email First Page
+fxa-headline-d54122be = Që të përdorni Dritare të Mençur, bëni hyrjen
+# Page Title for Email First Page
+fxa-pageTitle-9ef4f0dd = Dritare e Mençur | Llogari Mozilla
+# Description for New Device Login Email
+fxa-description-763ec700 = Tanimë mund të përdorni Dritare të Mençur në Firefox.
+# Subject for New Device Login Email
+fxa-subject-b04c0a2c = Hyrje e re në llogarinë tuaj Mozilla
+# Description for Passwordless Signin Otp Email
+fxa-description-8c69b083 = Ky email u përdor për të bërë hyrje që nga:
+# Headline for Passwordless Signin Otp Email
+fxa-headline-943c9f95 = Që të përdorni Dritare të Mençur, përfundoni hyrjen në llogari
 # Subject for Passwordless Signin Otp Email
 fxa-subject-ee265427 = Përdorni këtë kod që të përfundoni regjistrimin
 # Description for Passwordless Signup Otp Email
 fxa-description-ea6cd8f8 = Është krijuar një llogari duke përdorur këtë adresë email nga:
+# Headline for Passwordless Signup Otp Email
+fxa-headline-574e7a6e = Që të përdorni Dritare të Mençur në Firefox, përfundoni regjistrimin tuaj
 # Email From Name for Shared
 fxa-emailFromName-763f7f1a = Firefox
 # Email Logo Alt Text for Shared
 fxa-emailLogoAltText-763f7f1a = Firefox
 # Email Logo Width for Shared
 fxa-emailLogoWidth-ca27b150 = 120px
+# Description for Signin Cached Page
+fxa-description-d9154126 = Që të përdorni Dritare të Mençur, vazhdoni me llogarinë tuaj Mozilla.
 # Description for Signup Passwordless Code Page
 fxa-description-02723363 = Edhe një hap për të krijuar llogarinë tuaj dhe bërë hyrjen në të.
 # Subject for Verify Login Code Email
