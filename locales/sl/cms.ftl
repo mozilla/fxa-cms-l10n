@@ -268,7 +268,7 @@ fxa-emailLogoAltText-502f1bd9 = Mozilla
 # Header Logo Alt Text for Shared
 fxa-headerLogoAltText-502f1bd9 = Mozilla
 # Description for Signin Cached Page
-fxa-description-1745f244 = Nadaljujte s svojim Mozillin računom in odklenite funkcije VPN, kot je skrivanje lokacije.
+fxa-description-1745f244 = Nadaljujte s svojim računom Mozilla in odklenite funkcije VPN, kot je skrivanje lokacije.
 # Headline for Signin Passwordless Code Page
 fxa-headline-21296b0d = Aktivirajte vgrajeni VPN z računom Mozilla
 # Page Title for Signup Confirm Code Page
